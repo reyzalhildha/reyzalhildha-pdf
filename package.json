@@ -1,0 +1,37 @@
+{
+  "name": "pdf-studio",
+  "version": "1.0.0",
+  "description": "All-in-one client-side PDF toolkit",
+  "scripts": {
+    "copy-assets": "node scripts/copy-assets.mjs",
+    "predev": "npm run copy-assets",
+    "dev": "vite",
+    "prebuild": "npm run copy-assets",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@neslinesli93/qpdf-wasm": "^0.3.1",
+    "@pdfsmaller/pdf-encrypt-lite": "^1.2.0",
+    "docx": "^9.16.2",
+    "html2canvas": "^1.4.1",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.89.0",
+    "mammoth": "^1.13.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  },
+  "private": true
+}

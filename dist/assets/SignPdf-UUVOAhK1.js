@@ -1,0 +1,1 @@
+import{t as e}from"./PdfEditor-Bouh26wB.js";import{l as t}from"./index-Czkw6FV2.js";var n=t();function r(){return(0,n.jsx)(e,{mode:`sign`})}export{r as default};
