@@ -5,11 +5,14 @@ import '@fontsource-variable/inter'
 import '@fontsource-variable/fraunces'
 import './styles.css'
 import App from './App.jsx'
+import { ThemeProvider } from './lib/theme.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <HashRouter>
-      <App />
-    </HashRouter>
+    <ThemeProvider>
+      <HashRouter>
+        <App />
+      </HashRouter>
+    </ThemeProvider>
   </StrictMode>,
 )

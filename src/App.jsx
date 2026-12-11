@@ -4,6 +4,7 @@ import { Home as HomeIcon, ShieldCheck } from 'lucide-react'
 import Home from './components/Home.jsx'
 import ToolPage from './components/ToolPage.jsx'
 import { Spinner } from './components/ui.jsx'
+import ThemeToggle from './components/ThemeToggle.jsx'
 import { TOOLS } from './tools.js'
 
 function ScrollTop() {
@@ -48,13 +49,14 @@ export default function App() {
                 </Link>
               )
             })}
-            <Link to="/" className="topnav-all">
-              <HomeIcon size={15} /> All tools
+            <Link to="/" className="topnav-all" aria-label="All tools">
+              <HomeIcon size={15} /> <span className="topnav-label">All tools</span>
             </Link>
           </nav>
           <span className="privacy-chip" title="Files are processed locally in your browser and never uploaded">
             <ShieldCheck size={15} /> 100% private
           </span>
+          <ThemeToggle />
         </div>
       </header>
 
