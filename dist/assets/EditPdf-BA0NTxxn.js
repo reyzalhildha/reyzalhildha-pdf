@@ -1,1 +1,0 @@
-import{t as e}from"./PdfEditor-g1deBMPj.js";import{l as t}from"./index-yEjCgx-k.js";var n=t();function r(){return(0,n.jsx)(e,{mode:`edit`})}export{r as default};
